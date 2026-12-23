@@ -1,0 +1,855 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>主播录屏热舞视频_高清录屏合集_热门舞蹈直播回放</title>
+<meta name="description" content="主播录屏热舞视频专区，提供高清主播录屏热舞视频合集、热门舞蹈直播回放与舞曲解析，按标签筛选精彩片段，收录热门主播经典舞蹈名场面。">
+<meta name="keywords" content="主播录屏热舞视频,高清录屏合集,热门舞蹈直播回放,舞曲解析,舞蹈名场面">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --ink:#171a2b;
+  --ink-2:#3a3f58;
+  --muted:#6b7190;
+  --line:#e2e6f2;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --brand:#6b3df5;
+  --brand-2:#ff4d8d;
+  --brand-soft:#efe9ff;
+  --accent:#12b6a0;
+  --shadow:0 10px 30px rgba(31,20,86,.08);
+  --shadow-lg:0 18px 48px rgba(31,20,86,.14);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4{margin:0;line-height:1.3}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:8px}
+::selection{background:var(--brand);color:#fff}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;box-shadow:var(--shadow);
+}
+.logo-mark svg{width:20px;height:20px}
+.logo-text b{color:var(--brand)}
+
+.nav-toggle{
+  margin-left:auto;width:44px;height:40px;border-radius:10px;
+  border:1px solid var(--line);display:grid;place-items:center;background:#fff;
+}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink);transition:.25s;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.35rem;align-items:center}
+.nav a{
+  display:inline-block;padding:.45rem .78rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand)}
+.nav a.active{background:var(--brand);color:#fff}
+
+@media (max-width:860px){
+  .nav-toggle{display:grid}
+  .nav{
+    margin-left:0;width:100%;max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav.open{max-height:420px}
+  .nav ul{flex-direction:column;align-items:stretch;gap:.15rem;padding:.4rem 0 .6rem}
+  .nav a{display:block;padding:.7rem .8rem;border-bottom:1px solid var(--line)}
+}
+@media (min-width:861px){
+  .nav-toggle{display:none}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#241756 0%,#4a2299 45%,#7d2bb0 100%);
+  color:#fff;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.4rem,5vw,3.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:70%;
+  background:radial-gradient(circle at 30% 20%,rgba(255,77,141,.55),transparent 60%),
+             radial-gradient(circle at 70% 40%,rgba(18,182,160,.4),transparent 55%);
+  filter:blur(10px);pointer-events:none;
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:2}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.82rem;letter-spacing:.4px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--brand-2);box-shadow:0 0 0 4px rgba(255,77,141,.28)}
+.hero h1{font-size:clamp(1.75rem,4.4vw,2.9rem);letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffd6e6}
+.hero p.lead{margin:.9rem 0 1.5rem;color:#e4dcff;font-size:clamp(.95rem,1.6vw,1.08rem);max-width:48ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:12px;
+  font-weight:600;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:#fff;color:#4a2299;box-shadow:var(--shadow-lg)}
+.btn-primary:hover{transform:translateY(-2px)}
+.btn-ghost{border:1px solid rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.2rem);margin-top:1.8rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.4rem;line-height:1.2}
+.stat span{font-size:.82rem;color:#cfc4ff}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:22px;padding:1rem;backdrop-filter:blur(8px);box-shadow:var(--shadow-lg);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.85rem;color:#ded4ff;margin-top:.7rem;display:flex;justify-content:space-between;gap:.5rem}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr}
+}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.8vw,1.95rem);letter-spacing:.4px}
+.sec-head h2 span{color:var(--brand)}
+.sec-head p{color:var(--muted);margin:.7rem 0 0;font-size:.97rem}
+.eyebrow{font-size:.8rem;letter-spacing:2px;color:var(--brand-2);font-weight:700;text-transform:uppercase}
+
+/* filter bar */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;color:var(--ink-2);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(107,61,245,.28)}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .35rem .35rem 1rem;min-width:min(300px,100%);
+}
+.search-box input{border:0;outline:none;font-size:.9rem;flex:1;background:transparent;color:var(--ink);min-width:0}
+.search-box button{background:var(--brand);color:#fff;border-radius:999px;padding:.42rem .95rem;font-size:.85rem}
+@media (max-width:700px){.search-box{margin-left:0;width:100%}}
+
+/* cards grid */
+.grid{display:grid;gap:clamp(1rem,2.2vw,1.5rem);grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr))}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#d6cffa}
+.card-media{position:relative;overflow:hidden;background:#241756}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.tag-float{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(23,26,43,.72);color:#fff;
+  font-size:.74rem;padding:.2rem .62rem;border-radius:999px;backdrop-filter:blur(6px);
+}
+.dur{
+  position:absolute;bottom:.7rem;right:.7rem;background:rgba(23,26,43,.78);color:#fff;
+  font-size:.74rem;padding:.15rem .55rem;border-radius:8px;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.03rem}
+.card-body p{margin:0;font-size:.88rem;color:var(--muted)}
+.card-meta{display:flex;align-items:center;gap:.8rem;font-size:.8rem;color:var(--muted);flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.act{
+  display:inline-flex;align-items:center;gap:.32rem;font-size:.82rem;color:var(--ink-2);
+  padding:.32rem .6rem;border-radius:9px;transition:.2s;border:1px solid transparent;
+}
+.act:hover{background:var(--brand-soft);color:var(--brand)}
+.act.on{color:var(--brand-2);font-weight:700}
+.act svg{width:15px;height:15px}
+.empty{display:none;text-align:center;color:var(--muted);padding:2.4rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* about / two column */
+.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+@media (max-width:900px){.two-col{grid-template-columns:1fr}}
+.about-media{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg)}
+.about-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.about-media .float-note{
+  position:absolute;left:1rem;bottom:1rem;right:1rem;background:rgba(255,255,255,.94);
+  padding:.8rem 1rem;border-radius:14px;font-size:.85rem;color:var(--ink-2);box-shadow:var(--shadow);
+}
+.point-list{display:grid;gap:.9rem;margin-top:1.3rem}
+.point{display:flex;gap:.85rem;align-items:flex-start}
+.point-ico{
+  width:38px;height:38px;flex:0 0 auto;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:700;font-size:.88rem;
+}
+.point h4{font-size:.98rem;margin-bottom:.15rem}
+.point p{margin:0;font-size:.88rem;color:var(--muted)}
+
+/* steps / timeline */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:1rem}
+.step{
+  background:#fff;border-radius:var(--radius);padding:1.2rem;border:1px solid var(--line);
+  position:relative;transition:.22s;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-3px);border-color:#d6cffa}
+.step b.step-no{
+  display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;margin-bottom:.7rem;font-size:.9rem;
+}
+.step h4{font-size:1rem;margin-bottom:.35rem}
+.step p{margin:0;font-size:.88rem;color:var(--muted)}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:1.2rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+  display:flex;flex-direction:column;gap:.5rem;transition:.22s;
+}
+.news-item:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.news-date{font-size:.78rem;color:var(--brand-2);letter-spacing:.5px}
+.news-item h4{font-size:1rem}
+.news-item p{margin:0;font-size:.88rem;color:var(--muted)}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:600;text-align:left;
+}
+.faq-q .plus{
+  width:26px;height:26px;flex:0 0 auto;border-radius:8px;background:var(--brand-soft);color:var(--brand);
+  display:grid;place-items:center;font-weight:700;transition:.25s;
+}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.9rem}
+.faq-a p{padding:0 1.1rem 1.05rem;margin:0}
+.faq-item.open .faq-a{max-height:340px}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#241756,#6b3df5 70%,#ff4d8d 140%);
+  border-radius:24px;padding:clamp(1.8rem,4vw,3rem);color:#fff;
+  display:grid;grid-template-columns:1.1fr auto;gap:1.4rem;align-items:center;box-shadow:var(--shadow-lg);
+}
+.cta-band h2{font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.cta-band p{margin:.7rem 0 0;color:#e6dfff;font-size:.94rem;max-width:52ch}
+@media (max-width:760px){.cta-band{grid-template-columns:1fr}}
+
+/* Footer */
+.site-footer{background:#141731;color:#b9bede;padding:clamp(2rem,4vw,3rem) 0 1.2rem;margin-top:1rem}
+.footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+@media (max-width:820px){.footer-top{grid-template-columns:1fr;gap:1.2rem}}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer p,.site-footer li{font-size:.87rem;line-height:1.9}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  margin-top:1.8rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast & modal & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#171a2b;color:#fff;padding:.75rem 1.3rem;border-radius:12px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,15,40,.55);backdrop-filter:blur(4px);
+  display:grid;place-items:center;padding:1.2rem;opacity:0;pointer-events:none;transition:.25s;z-index:180;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.5rem;
+  transform:translateY(14px);transition:.28s;max-height:88vh;overflow:auto;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{font-size:1.15rem;margin-bottom:.6rem}
+.modal p{font-size:.9rem;color:var(--muted);margin:.5rem 0}
+.modal textarea,.modal input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;font-size:.9rem;
+  font-family:inherit;margin-top:.4rem;color:var(--ink);
+}
+.modal-close{
+  margin-top:1rem;width:100%;background:var(--brand);color:#fff;padding:.7rem;border-radius:12px;font-weight:600;
+}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:14px;
+  background:var(--brand);color:#fff;display:grid;place-items:center;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:.28s;z-index:90;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:#5730d6;transform:translateY(-3px)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="主播录屏热舞视频首页">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+      </span>
+      <span class="logo-text">主播录屏<b>热舞视频</b></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false"><span></span></button>
+    <nav class="nav" id="mainNav">
+      <ul>
+        <li><a href="#library" class="active">录屏合集</a></li>
+        <li><a href="#about">内容解析</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#news">舞蹈资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="badge"><span class="dot"></span>2026 冬季更新 · 高清版收录</span>
+      <h1 id="hero-title">主播录屏<em>热舞视频</em>精选合集</h1>
+      <p class="lead">这里聚合了各直播频道的高清主播录屏热舞视频，从热门舞蹈直播回放到经典舞台名场面，按舞种、节奏与场景精细归档，帮助你快速找到想回顾的那一段精彩舞蹈。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#library">浏览录屏合集</a>
+        <a class="btn btn-ghost" href="#about">了解内容解析</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>1280+</b><span>已归档录屏片段</span></div>
+        <div class="stat"><b>36</b><span>舞蹈风格标签</span></div>
+        <div class="stat"><b>1080P</b><span>主力清晰度</span></div>
+      </div>
+    </div>
+    <figure class="hero-card">
+      <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=900&q=70" alt="主播在舞台上进行热舞表演的录屏画面截图，灯光与舞美效果清晰" loading="lazy" width="900" height="562">
+      <figcaption><span>本期推荐：舞台灯光版街舞录屏</span><span>04:52</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- LIBRARY -->
+<section id="library" aria-labelledby="lib-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Screen Recording Library</p>
+      <h2 id="lib-title"><span>主播录屏热舞视频</span>分类合集</h2>
+      <p>按舞种与场景筛选，点击标签即可查看对应的高清录屏片段；卡片下方的点赞与收藏会即时记录你的偏好。</p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="chip active" data-tag="all">全部</button>
+      <button class="chip" data-tag="街舞">街舞</button>
+      <button class="chip" data-tag="韩舞">韩舞</button>
+      <button class="chip" data-tag="爵士">爵士</button>
+      <button class="chip" data-tag="国风">国风</button>
+      <button class="chip" data-tag="拉丁">拉丁</button>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索录屏片段关键词" aria-label="搜索录屏片段">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+    </div>
+
+    <div class="grid" id="cardGrid">
+
+      <article class="card" data-tag="街舞" data-title="霓虹街区街舞录屏">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=700&q=70" alt="霓虹灯下主播表演街舞的热舞视频录屏截图，动作定格清晰" loading="lazy" width="700" height="438">
+          <span class="tag-float">街舞</span><span class="dur">03:48</span>
+        </div>
+        <div class="card-body">
+          <h3>霓虹街区 · 街舞现场录屏</h3>
+          <p>夜间户外场地，霓虹灯带配合鼓点切换，主播完成多段地板动作与定格衔接，是近期收藏量较高的录屏片段。</p>
+          <div class="card-meta"><span>1080P</span><span>主播：星河</span><span>播放 2.4万</span></div>
+          <div class="card-actions">
+            <button class="act like" data-count="1286"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"></path></svg><span>1286</span></button>
+            <button class="act fav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg><span>收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="韩舞" data-title="练习室韩舞镜面录屏">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=700&q=70" alt="练习室内主播进行韩舞排练的热舞视频录屏画面，镜面反射清晰" loading="lazy" width="700" height="438">
+          <span class="tag-float">韩舞</span><span class="dur">04:12</span>
+        </div>
+        <div class="card-body">
+          <h3>练习室 · 韩舞镜面录屏</h3>
+          <p>镜面机位拍摄完整队形变化，节拍点切分清楚，适合作为韩舞步伐拆解与录屏回看的参考素材。</p>
+          <div class="card-meta"><span>1080P</span><span>主播：小满</span><span>播放 1.9万</span></div>
+          <div class="card-actions">
+            <button class="act like" data-count="964"><svg viewBox="0 0 24 24" fill="none"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z" stroke="currentColor" stroke-width="2"></path></svg><span>964</span></button>
+            <button class="act fav"><svg viewBox="0 0 24 24" fill="none"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" stroke="currentColor" stroke-width="2"></path></svg><span>收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="爵士" data-title="爵士灯光舞台录屏">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=700&q=70" alt="舞台追光下主播演绎爵士热舞的视频录屏截图，舞姿舒展" loading="lazy" width="700" height="438">
+          <span class="tag-float">爵士</span><span class="dur">05:06</span>
+        </div>
+        <div class="card-body">
+          <h3>追光舞台 · 爵士热舞录屏</h3>
+          <p>单点追光配合烟雾效果，动作幅度大、节奏感强，录屏保留了完整的入场与收尾设计。</p>
+          <div class="card-meta"><span>1080P</span><span>主播：梨梨</span><span>播放 3.1万</span></div>
+          <div class="card-actions">
+            <button class="act like" data-count="1542"><svg viewBox="0 0 24 24" fill="none"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z" stroke="currentColor" stroke-width="2"></path></svg><span>1542</span></button>
+            <button class="act fav"><svg viewBox="0 0 24 24" fill="none"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" stroke="currentColor" stroke-width="2"></path></svg><span>收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="国风" data-title="国风舞台舞蹈录屏">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=70" alt="国风舞美背景前主播热舞表演的录屏画面，水袖与灯光交织" loading="lazy" width="700" height="438">
+          <span class="tag-float">国风</span><span class="dur">04:30</span>
+        </div>
+        <div class="card-body">
+          <h3>水墨舞台 · 国风舞蹈录屏</h3>
+          <p>水墨投影与鼓点结合，主播将传统身韵融入现代节奏，录屏完整保留转场与定格镜头。</p>
+          <div class="card-meta"><span>4K 转 1080P</span><span>主播：云舒</span><span>播放 2.7万</span></div>
+          <div class="card-actions">
+            <button class="act like" data-count="1320"><svg viewBox="0 0 24 24" fill="none"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z" stroke="currentColor" stroke-width="2"></path></svg><span>1320</span></button>
+            <button class="act fav"><svg viewBox="0 0 24 24" fill="none"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" stroke="currentColor" stroke-width="2"></path></svg><span>收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="拉丁" data-title="拉丁双人舞录屏">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=700&q=70" alt="拉丁舞搭档在彩排现场配合热舞的视频录屏截图，旋转动作连贯" loading="lazy" width="700" height="438">
+          <span class="tag-float">拉丁</span><span class="dur">03:35</span>
+        </div>
+        <div class="card-body">
+          <h3>彩排现场 · 拉丁热舞录屏</h3>
+          <p>双人配合与旋转步伐密集，录屏采用固定机位加特写切换，方便观察重心转移与节奏落点。</p>
+          <div class="card-meta"><span>1080P</span><span>主播：阿澈</span><span>播放 1.2万</span></div>
+          <div class="card-actions">
+            <button class="act like" data-count="742"><svg viewBox="0 0 24 24" fill="none"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z" stroke="currentColor" stroke-width="2"></path></svg><span>742</span></button>
+            <button class="act fav"><svg viewBox="0 0 24 24" fill="none"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" stroke="currentColor" stroke-width="2"></path></svg><span>收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="街舞" data-title="快节奏街舞连跳录屏">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=700&q=70" alt="快节奏音乐中主播连跳街舞的热舞视频录屏截图，连续动作抓拍" loading="lazy" width="700" height="438">
+          <span class="tag-float">街舞</span><span class="dur">06:18</span>
+        </div>
+        <div class="card-body">
+          <h3>快节奏 · 街舞连跳录屏</h3>
+          <p>连续三首快节奏舞曲衔接，几乎无剪辑断点，是一段完整度较高的长时长录屏素材。</p>
+          <div class="card-meta"><span>1080P</span><span>主播：Kiki</span><span>播放 4.6万</span></div>
+          <div class="card-actions">
+            <button class="act like" data-count="2108"><svg viewBox="0 0 24 24" fill="none"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z" stroke="currentColor" stroke-width="2"></path></svg><span>2108</span></button>
+            <button class="act fav"><svg viewBox="0 0 24 24" fill="none"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" stroke="currentColor" stroke-width="2"></path></svg><span>收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="empty" id="emptyState">没有找到匹配的录屏片段，换个舞种标签或关键词再试试。</div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" aria-labelledby="about-title">
+  <div class="wrap">
+    <div class="two-col">
+      <div>
+        <p class="eyebrow">Content Analysis</p>
+        <h2 id="about-title">为什么大家都在看<span>主播录屏热舞视频</span></h2>
+        <p style="color:var(--muted)">与十几秒的短视频不同，一段完整的主播录屏热舞视频往往保留了开场热身、正段落表演与收尾致谢，动作的连贯性和舞段的完整性都更容易被看懂。我们把来自不同直播频道的高清录屏按舞种与场景重新编排，让每一段舞蹈的节奏逻辑都清晰可见。</p>
+        <div class="point-list">
+          <div class="point">
+            <span class="point-ico">01</span>
+            <div><h4>完整舞段可回看</h4><p>不掐掉前奏与间奏，录屏保留了编舞的起承转合，适合一次看完整个舞台表现。</p></div>
+          </div>
+          <div class="point">
+            <span class="point-ico">02</span>
+            <div><h4>舞种标签精细分类</h4><p>街舞、韩舞、爵士、国风、拉丁等多个标签并行，按兴趣直达对应片段，不必盲翻。</p></div>
+          </div>
+          <div class="point">
+            <span class="point-ico">03</span>
+            <div><h4>画面细节保留更好</h4><p>1080P 主力清晰度，灯位、机位与队形变化都有明确记录，学习与欣赏两不误。</p></div>
+          </div>
+          <div class="point">
+            <span class="point-ico">04</span>
+            <div><h4>节奏与舞曲匹配说明</h4><p>每段录屏都标注了舞曲速度与段落特点，帮助理解动作设计与音乐之间的关系。</p></div>
+          </div>
+        </div>
+      </div>
+      <figure class="about-media">
+        <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=900&q=70" alt="热舞视频录屏的观看场景，屏幕中呈现主播舞蹈画面与节拍信息" loading="lazy" width="900" height="675">
+        <figcaption class="float-note">一段完整录屏的价值，在于保留舞蹈与音乐的真实节奏关系。</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- GUIDE -->
+<section id="guide" aria-labelledby="guide-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Viewing Guide</p>
+      <h2 id="guide-title">挑选与观看<span>热舞录屏</span>的四个步骤</h2>
+      <p>从公开直播回放中甄选片段，再到整理成可反复观看的录屏档案，大致会经过下面几步。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <b class="step-no">1</b>
+        <h4>确定舞种偏好</h4>
+        <p>先想清楚自己想看街舞的爆发力，还是韩舞的整齐队形，或者国风舞蹈的身韵细节，标签筛选会更高效。</p>
+      </div>
+      <div class="step">
+        <b class="step-no">2</b>
+        <h4>核对清晰度与时长</h4>
+        <p>长时段录屏适合欣赏完整舞台，短片段适合观察某个动作细节，两者用途不同，按需选择。</p>
+      </div>
+      <div class="step">
+        <b class="step-no">3</b>
+        <h4>关注机位与灯光</h4>
+        <p>固定全景机位便于看队形，近景机位便于看表情与手部动作；灯光条件会直接影响录屏的观看体验。</p>
+      </div>
+      <div class="step">
+        <b class="step-no">4</b>
+        <h4>记录与收藏</h4>
+        <p>遇到喜欢的片段就点上收藏，后续按标签回看会更方便，也能形成自己的舞蹈参考清单。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section id="news" aria-labelledby="news-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Dance News</p>
+      <h2 id="news-title">近期<span>舞蹈直播回放</span>动态</h2>
+      <p>整理近期值得留意的直播舞蹈活动与录屏收录进展，帮助爱好者跟上更新节奏。</p>
+    </div>
+    <div class="news-grid">
+      <article class="news-item">
+        <span class="news-date">2026 / 11 / 28</span>
+        <h4>冬季舞台季开启，街舞专场录屏集中上线</h4>
+        <p>多个直播频道在冬季推出街舞主题夜场，包含地板动作挑战与即兴对决，完整录屏已逐步归档至街舞标签下。</p>
+      </article>
+      <article class="news-item">
+        <span class="news-date">2026 / 11 / 19</span>
+        <h4>韩舞镜面机位成为热门录屏形式</h4>
+        <p>练习室镜面拍摄方式因队形对称、节奏分明，被越来越多观众称为最适合反复回看的舞蹈录屏形式。</p>
+      </article>
+      <article class="news-item">
+        <span class="news-date">2026 / 11 / 06</span>
+        <h4>国风舞蹈专题：传统乐器与现代鼓点融合</h4>
+        <p>一批以水墨投影为背景的国风舞蹈直播回放上线，编舞把水袖与身韵动作融入现代节拍，画面层次丰富。</p>
+      </article>
+      <article class="news-item">
+        <span class="news-date">2026 / 10 / 22</span>
+        <h4>录屏清晰度升级，1080P 成为收录标准</h4>
+        <p>随着推流带宽提升，新收录的主播录屏热舞视频基本以 1080P 为标准，部分舞台场次提供转码后的高清版本。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">FAQ</p>
+      <h2 id="faq-title">关于<span>录屏热舞视频</span>的常见问题</h2>
+      <p>下面整理了观看与收录过程中最常被问到的问题，点击问题即可展开查看解答。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">什么样的主播录屏热舞视频更适合新手回看？<span class="plus">+</span></button>
+        <div class="faq-a"><p>建议从时长在三到五分钟、机位固定的完整舞段开始看起。这类录屏通常保留完整的入场与收尾，节奏变化清楚，比循环切换镜头的剪辑版更容易看清动作衔接。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么同一段舞蹈会有不同版本的录屏？<span class="plus">+</span></button>
+        <div class="faq-a"><p>同一场直播可能有多个机位同时录制，或者在不同时间重复表演。不同版本的灯光、机位角度和观众互动氛围都不一样，多版本并存也方便对比观察细节。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">标签里的街舞、韩舞、爵士是怎么区分的？<span class="plus">+</span></button>
+        <div class="faq-a"><p>主要依据编舞风格与舞曲特点划分：街舞偏重爆发力与即兴，韩舞强调队形整齐与点卡准确，爵士更看重线条与舞台表现，国风则融入身韵与东方舞美元素。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">收藏和点赞的记录会保存吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>页面上的点赞与收藏状态会在当前浏览过程中保持，点击后图标与数字会即时变化；刷新页面后状态会回到初始值，属于前端演示性质的交互反馈。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何推荐一段自己喜欢的舞蹈录屏？<span class="plus">+</span></button>
+        <div class="faq-a"><p>页面底部提供了推荐入口，填写舞蹈类型与片段特征说明即可提交。收到信息后我们会核对画质与内容完整性，合格片段将补充进对应标签的合集列表。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section aria-labelledby="cta-title">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2 id="cta-title">有想收录的热舞录屏片段？</h2>
+        <p>把你觉得值得反复观看的主播录屏热舞视频推荐给我们，标注舞种与亮点动作，我们会定期整理并更新到分类合集中。</p>
+      </div>
+      <button class="btn btn-primary" id="openSubmit">提交推荐</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <h4>主播录屏热舞视频</h4>
+        <p>专注整理高清主播录屏热舞视频合集，覆盖街舞、韩舞、爵士、国风、拉丁等多种舞种的直播回放与舞台录屏，为舞蹈爱好者提供清晰、连续的观看参考。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#library">录屏合集</a></li>
+          <li><a href="#about">内容解析</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#news">舞蹈资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li>街舞录屏合集</li>
+          <li>韩舞直播回放</li>
+          <li>爵士舞台录屏</li>
+          <li>国风舞蹈视频</li>
+          <li>拉丁热舞片段</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 主播录屏热舞视频 · 内容仅供参考与交流</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M12 19V5"></path><path d="M5 12l7-7 7 7"></path></svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <h3 id="submitTitle">推荐舞蹈录屏</h3>
+    <p>请简要描述片段所属舞种、舞台特点或值得一看的动作段落。</p>
+    <input type="text" id="submitTitleInput" placeholder="片段名称，例如：冬季舞台街舞专场">
+    <textarea id="submitDesc" rows="4" placeholder="推荐理由与亮点说明"></textarea>
+    <button class="modal-close" id="closeSubmit">提交推荐</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "主播录屏热舞视频",
+  "url": "https://example.com/",
+  "description": "主播录屏热舞视频专区，提供高清主播录屏热舞视频合集、热门舞蹈直播回放与舞曲解析，按标签筛选精彩片段。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "主播录屏热舞视频",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=200&q=60"
+    }
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.nav a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 卡片筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyState = document.getElementById('emptyState');
+  var searchInput = document.getElementById('searchInput');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = currentTag === 'all' || card.getAttribute('data-tag') === currentTag;
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.style.display = visible === 0 ? 'block' : 'none';
+    if(kw && visible > 0) showToast('已筛选出 ' + visible + ' 段相关录屏');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('on');
+      var now = liked ? base + 1 : base;
+      span.textContent = now;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已为这段热舞录屏点赞' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('on');
+      var span = btn.querySelector('span');
+      span.textContent = faved ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      showToast(faved ? '已加入收藏清单' : '已移出收藏清单');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 推荐弹窗 */
+  var modal = document.getElementById('submitModal');
+  var openSubmit = document.getElementById('openSubmit');
+  var closeSubmit = document.getElementById('closeSubmit');
+  openSubmit.addEventListener('click', function(){
+    modal.classList.add('show');
+    modal.setAttribute('aria-hidden','false');
+    document.getElementById('submitTitleInput').focus();
+  });
+  function closeModal(){
+    modal.classList.remove('show');
+    modal.setAttribute('aria-hidden','true');
+  }
+  closeSubmit.addEventListener('click', function(){
+    var t = document.getElementById('submitTitleInput').value.trim();
+    var d = document.getElementById('submitDesc').value.trim();
+    if(!t || !d){
+      showToast('请填写片段名称与推荐理由');
+      return;
+    }
+    closeModal();
+    document.getElementById('submitTitleInput').value = '';
+    document.getElementById('submitDesc').value = '';
+    showToast('推荐已提交，感谢你的分享');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
